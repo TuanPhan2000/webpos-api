@@ -1,0 +1,19 @@
+server:
+  port: 0  # Random port để scale
+
+spring:
+  application:
+    name: BACK-OFFICE-SERVICE  # Phải viết hoa để Eureka nhận
+  datasource:
+    url: jdbc:postgresql://localhost:5434/webpos_back_office
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
